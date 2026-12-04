@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import axios from 'axios'
+import axios from 'axios';
 
 function Home()
 {
@@ -18,7 +18,7 @@ function Home()
                 }
             )
             alert(res.data.message)
-            navigate("/admin")
+            navigate("/main/admin")
         }
         catch(err)
         {
@@ -31,7 +31,7 @@ function Home()
         setRole(selectedRole)
         if(selectedRole === "user")
         {
-            navigate("/user")
+            navigate("/main/user")
         }
     }
     return(
@@ -57,9 +57,10 @@ function Home()
                 />
                 <button onClick={checkAdmin}>Enter</button>
             </div>
+    
             }
         </div>
     )
 }
 
-export default Home
+export default Home;

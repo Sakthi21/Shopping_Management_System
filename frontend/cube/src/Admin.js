@@ -68,7 +68,7 @@ function Admin({ products, addNewProduct, deleteProduct, updateProduct })
     return(
         <div>
 
-            <button onClick={() => navigate("/")}>
+            <button onClick={() => navigate("/main")}>
                 HOME
             </button>
             <h2>Admin Dashboard</h2>

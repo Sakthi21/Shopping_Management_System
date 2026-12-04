@@ -96,7 +96,7 @@ function User({ products, fetchProducts, checkoutProducts })
                 setCart={setCart}
                 checkoutProducts={checkoutProducts}
                 onBack={() => setShowCart(false)}
-                onHome={() => navigate("/")}
+                onHome={() => navigate("/main")}
             />
         )
     }
@@ -104,7 +104,7 @@ function User({ products, fetchProducts, checkoutProducts })
     return(
         <div>
 
-            <button onClick={() => navigate("/")}>
+            <button onClick={() => navigate("/main")}>
                 HOME
             </button>
 
